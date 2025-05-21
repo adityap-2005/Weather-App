@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 89vh;
+    background-color: #2277ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+
+.weather-container{
+    color: white;
+}
+
+.temp{
+    font-size: 3.5rem;
+}
+
+.time-location{
+    font-size: 1.25rem;
+}
+
+.condition{
+    font-size: 0.75rem;
+}
+
+.search-bar{
+    height: 0.5rem;
+    margin: 0.5em;
+    padding:0.5rem;
+    display: flex;
+    justify-content: start;
+    align-items:first baseline;
+    background-color: transparent;
+}
+
+.search-bar button{
+    background-color: white;
+    margin-left: 30rem;
+    margin-bottom: 1rem;
+    padding:0.25rem 1rem;
+    border-radius: 1rem;
+}
+
+.search-bar input{
+    font-style: italic;
+    width: 40rem;
+    border-radius : 1rem;
+    padding: 0.5rem;
+}
